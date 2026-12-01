@@ -1,0 +1,26 @@
+# Virtual environment (libraries installed on this laptop only)
+.venv/
+
+# Python's auto-made cache files
+__pycache__/
+
+# Jupyter's auto-saved backup copies of the notebook
+.ipynb_checkpoints/
+
+# LFW dataset (downloaded by scikit-learn, never stored in git)
+data/
+
+# Model files (downloaded automatically on first run)
+models/
+
+# Never commit face photos
+*.jpg
+*.jpeg
+
+# Personal learning notebook (kept on this laptop only)
+notebook.ipynb
+
+# Personal notes and local settings (kept on this laptop only)
+CLAUDE.md
+CLAUDE.local.md
+.claude/

@@ -1,0 +1,30 @@
+{
+  "dataset": "LFW (Labeled Faces in the Wild), funneled, via scikit-learn",
+  "seed": 42,
+  "photos_embedded": 4899,
+  "face_detection_rate": 1.0,
+  "cpu_seconds_per_photo": 0.0084,
+  "test_set": {
+    "enrolled_people": 212,
+    "gallery_photos": 636,
+    "enrolled_probes": 816,
+    "stranger_probes": 1000
+  },
+  "threshold_rule": "lowest threshold with FAR <= 1% on the tune people",
+  "chosen_threshold": 0.45,
+  "test_at_chosen_threshold": {
+    "threshold": 0.45,
+    "accuracy": 0.9917,
+    "far": 0.004,
+    "frr": 0.0123,
+    "wrong_person_rate": 0.0012
+  },
+  "test_at_opencv_default_0.363": {
+    "threshold": 0.363,
+    "accuracy": 0.8067,
+    "far": 0.348,
+    "frr": 0.0012,
+    "wrong_person_rate": 0.0025
+  },
+  "test_rank1_identification": 0.9963
+}
